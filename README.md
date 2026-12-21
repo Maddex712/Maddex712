@@ -7,6 +7,7 @@ I make Android ports and handheld projects, mostly for the AYN Thor and its two 
 - **[FNaF 2 Redone](https://github.com/Maddex712/fnaf2-redone)** – dual-screen survival for Android and the AYN Thor
 - **[FNaF 3 Redone](https://github.com/Maddex712/fnaf3-redone)** – the office on the top screen, with cameras and maintenance controls on the Thor’s touchscreen
 - **[FNaFWorldDS](https://github.com/Maddex712/FNaFWorldDS)** – FNaF World Refreshed on the Thor, with a live map, drag-and-drop party editing and battle commands on the touchscreen
+- **[Frickbear’s 3 DS](https://github.com/Maddex712/Frickbears3DS)** – import the game ZIP directly on the Thor, then tap the touchscreen map to switch between eight camera feeds on the top screen
 - **[OpenBonkDS](https://github.com/Maddex712/OpenBonkDS)** – dual-screen Megabonk for the AYN Thor, with a live map and upgrade choices on the touchscreen
 
 If you enjoy what I make, you can buy me a coffee:
