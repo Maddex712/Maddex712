@@ -3,6 +3,7 @@
 I make Android ports and handheld projects, mostly for the AYN Thor and its two screens.
 
 - **[WiiDS](https://github.com/Maddex712/WiiDS)** – Wii and GameCube favourites running natively on the AYN Thor, with a DS-style second screen
+- **[Open Ops 3](https://github.com/Maddex712/Open-Ops-3)** – play solo Black Ops III Zombies on Android with your own Steam files, download Workshop maps and save mid-round on the Odin 3 or Thor · [Download APK](https://github.com/Maddex712/Open-Ops-3/releases/latest/download/OpenOps3.apk)
 - **[FNaF Redone](https://github.com/Maddex712/fnaf-redone-again)** – an Android port with single and dual screen support, plus a Windows client
 - **[FNaF 2 Redone](https://github.com/Maddex712/fnaf2-redone)** – dual-screen survival for Android and the AYN Thor
 - **[FNaF 3 Redone](https://github.com/Maddex712/fnaf3-redone)** – the office on the top screen, with cameras and maintenance controls on the Thor’s touchscreen
