@@ -11,6 +11,10 @@ I make Android ports and handheld projects, mostly for the AYN Thor and its two 
 - **[Frickbear’s 3 DS](https://github.com/Maddex712/Frickbears3DS)** – import the game ZIP directly on the Thor, then tap the touchscreen map to switch between eight camera feeds on the top screen
 - **[OpenBonkDS](https://github.com/Maddex712/OpenBonkDS)** – dual-screen Megabonk for the AYN Thor, with a live map and upgrade choices on the touchscreen
 
+### Utilities
+
+- **[Sidekey](https://github.com/Maddex712/Sidekey)** – double-tap Back to adjust brightness, volume, cooling and performance without leaving your game on the AYN Thor or Odin 3 · [Download APK](https://github.com/Maddex712/Sidekey/releases/latest/download/Sidekey.apk)
+
 If you enjoy what I make, you can buy me a coffee:
 
 [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/maddex712)
