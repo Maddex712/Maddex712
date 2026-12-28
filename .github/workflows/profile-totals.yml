@@ -1,0 +1,53 @@
+name: Update profile totals
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  totals:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          retries: 2
+          script: |
+            const { owner, repo } = context.repo
+            const projects = await github.paginate('GET /users/{username}/repos', {
+              username: owner, type: 'owner', per_page: 100
+            })
+            const totals = { stars: 0, downloads: 0 }
+            for (const project of projects) {
+              if (project.private) continue
+              totals.stars += project.stargazers_count
+              const releases = await github.paginate('GET /repos/{owner}/{repo}/releases', {
+                owner, repo: project.name, per_page: 100
+              })
+              for (const release of releases) {
+                if (release.draft) continue
+                for (const asset of release.assets) totals.downloads += asset.download_count
+              }
+            }
+            core.info(JSON.stringify(totals))
+
+            // Keep automated updates out of the profile README's history.
+            const branch = 'profile-stats'
+            const path = 'totals.svg'
+            const { data: file } = await github.rest.repos.getContent({ owner, repo, path, ref: branch })
+            const original = Buffer.from(file.content, 'base64').toString()
+            let svg = original
+            for (const [id, count] of Object.entries(totals)) {
+              const field = new RegExp(`(?<=id="${id}">)[0-9,]+`)
+              if (!field.test(svg)) throw new Error(`Missing counter: ${id}`)
+              svg = svg.replace(field, count.toLocaleString('en-US'))
+            }
+            if (svg === original) return
+            await github.rest.repos.createOrUpdateFileContents({
+              owner, repo, branch, path, sha: file.sha,
+              message: 'Refresh profile totals',
+              content: Buffer.from(svg).toString('base64')
+            })

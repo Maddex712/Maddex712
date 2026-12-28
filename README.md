@@ -2,6 +2,8 @@
 
 I make Android ports and handheld projects, mostly for the AYN Thor and its two screens.
 
+[![Total stars and downloads](https://raw.githubusercontent.com/Maddex712/Maddex712/profile-stats/totals.svg)](https://github.com/Maddex712?tab=repositories "Stars and release downloads across all public repositories")
+
 - **[WiiDS](https://github.com/Maddex712/WiiDS)** – Wii and GameCube favourites running natively on the AYN Thor, with a DS-style second screen
 - **[Open Ops 3](https://github.com/Maddex712/Open-Ops-3)** – play solo Black Ops III Zombies on Android with your own Steam files, download Workshop maps and save mid-round on the Odin 3 or Thor
 - **[Giants Launcher](https://github.com/Maddex712/Giants-Launcher)** – play Skylanders Giants on Android handhelds with your own Xbox 360 ISO, browse animated 3D figures and swap Skylanders mid-game
