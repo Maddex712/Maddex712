@@ -10,8 +10,8 @@
     <text x="33" y="21" textLength="57" lengthAdjust="spacingAndGlyphs">Total stars</text>
     <text x="184" y="21" textLength="94" lengthAdjust="spacingAndGlyphs">Total downloads</text>
     <g text-anchor="end" font-weight="700" font-size="14">
-      <text x="132" y="21" fill="#ffcf55" id="stars">117</text>
-      <text x="338" y="21" fill="#62d895" id="downloads">18,850</text>
+      <text x="132" y="21" fill="#ffcf55" id="stars">118</text>
+      <text x="338" y="21" fill="#62d895" id="downloads">19,179</text>
     </g>
   </g>
 </svg>
